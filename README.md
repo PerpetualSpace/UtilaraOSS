@@ -73,3 +73,7 @@ The `PluginManager` auto-discovers and loads every subdirectory in `src/plugins/
 ## License
 
 MIT
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=PerpetualSpace/UtilaraOSS&type=date&legend=bottom-right)](https://www.star-history.com/?repos=PerpetualSpace%2FUtilaraOSS&type=date&legend=bottom-right)
