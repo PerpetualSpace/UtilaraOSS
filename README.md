@@ -78,10 +78,6 @@ MIT
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=PerpetualSpace%2FUtilaraOSS%2CUtilaraOSS%2FUtilaraOSS&type=date&legend=bottom-right">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PerpetualSpace/UtilaraOSS%2CUtilaraOSS/UtilaraOSS&type=date&theme=dark&legend=bottom-right&sealed_token=KbHHMHCmKyOxRo5CFwx0DAXymc0PPw5IzJXp9vRMJnCXWt9dE6y01TNej6eKELYqjyucAr18KGXC7sQDl5uHOELW09NqDkKuzrnf1fRD0kYTzTjeK1tDEuCLrG39t4rz7JeVu_R9bc3UrwJoFxwM8UjQIYvW1-7PWyh5sxMOTd6eM2ZSqdRQnx4zVMDx" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=PerpetualSpace/UtilaraOSS%2CUtilaraOSS/UtilaraOSS&type=date&legend=bottom-right&sealed_token=KbHHMHCmKyOxRo5CFwx0DAXymc0PPw5IzJXp9vRMJnCXWt9dE6y01TNej6eKELYqjyucAr18KGXC7sQDl5uHOELW09NqDkKuzrnf1fRD0kYTzTjeK1tDEuCLrG39t4rz7JeVu_R9bc3UrwJoFxwM8UjQIYvW1-7PWyh5sxMOTd6eM2ZSqdRQnx4zVMDx" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=PerpetualSpace/UtilaraOSS%2CUtilaraOSS/UtilaraOSS&type=date&legend=bottom-right&sealed_token=KbHHMHCmKyOxRo5CFwx0DAXymc0PPw5IzJXp9vRMJnCXWt9dE6y01TNej6eKELYqjyucAr18KGXC7sQDl5uHOELW09NqDkKuzrnf1fRD0kYTzTjeK1tDEuCLrG39t4rz7JeVu_R9bc3UrwJoFxwM8UjQIYvW1-7PWyh5sxMOTd6eM2ZSqdRQnx4zVMDx" />
- </picture>
-</a>
+## Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=PerpetualSpace/UtilaraOSS%2CUtilaraOSS/UtilaraOSS&type=date&legend=bottom-right&sealed_token=KbHHMHCmKyOxRo5CFwx0DAXymc0PPw5IzJXp9vRMJnCXWt9dE6y01TNej6eKELYqjyucAr18KGXC7sQDl5uHOELW09NqDkKuzrnf1fRD0kYTzTjeK1tDEuCLrG39t4rz7JeVu_R9bc3UrwJoFxwM8UjQIYvW1-7PWyh5sxMOTd6eM2ZSqdRQnx4zVMDx)](https://www.star-history.com/?repos=PerpetualSpace%2FUtilaraOSS%2CUtilaraOSS%2FUtilaraOSS&type=date&legend=bottom-right)
